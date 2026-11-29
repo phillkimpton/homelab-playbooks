@@ -4,6 +4,8 @@ Build an isolated red-team lab on a Proxmox host. The result is a Kali box you c
 
 I built this to practise for an offensive-security exam on hardware that also runs things my family depends on. The lab had to be useful and unable to reach the house. That constraint shaped every decision below.
 
+The nudge to actually start came from Miguel Llamazares and his write-up, [Passing the OSAI cert in just 1h 22min](https://mll.sh/passing-osai/). If you are weighing up OffSec's OSAI+, read it first.
+
 ## What you end up with
 
 - An internal-only virtual network with no path off the host.

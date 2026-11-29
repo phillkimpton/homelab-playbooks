@@ -30,6 +30,10 @@ More land here as I build them.
 
 These build labs for learning. A red-team lab exists to be attacked, so the whole point of the Proxmox guide is keeping that lab away from anything you care about. Read the boundary notes in each guide before you run it on a network that also does real work.
 
+## Credits
+
+This started with Miguel Llamazares. His write-up, [Passing the OSAI cert in just 1h 22min](https://mll.sh/passing-osai/), is what pushed me to stop thinking about OffSec's OSAI+ and actually study for it. If you are weighing up the cert, read that first. He is on [LinkedIn](https://www.linkedin.com/in/mllamazares/).
+
 ## License
 
 MIT. Use it, change it, ship your own version.
