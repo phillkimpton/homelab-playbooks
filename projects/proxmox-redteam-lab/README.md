@@ -2,7 +2,7 @@
 
 Build an isolated red-team lab on a Proxmox host. The result is a Kali box you can attack from and practise on, that reaches the internet for tool updates but cannot touch your hypervisor, your other machines, or anything else on your network. The isolation is built into the wiring, not bolted on with a rule you hope holds.
 
-I built this to practise for an offensive-security exam on hardware that also runs things my family depends on. The lab had to be useful and unable to reach the house. That constraint shaped every decision below.
+I built this to practise for an offensive-security exam. The host is dedicated to the lab, but it shares the home network, so the lab had to be useful and unable to reach anything else on it. That constraint shaped every decision below.
 
 The nudge to actually start came from Miguel Llamazares and his write-up, [Passing the OSAI cert in just 1h 22min](https://mll.sh/passing-osai/). If you are weighing up OffSec's OSAI+, read it first.
 
@@ -21,6 +21,14 @@ The nudge to actually start came from Miguel Llamazares and his write-up, [Passi
 - A private way to reach the Proxmox host. I use Tailscale to the host. Plain SSH to it works just as well.
 - A Mac or Linux workstation to drive it from, with an RDP client for the desktop. Microsoft Remote Desktop is free and fine.
 - Kali Linux. The guide uses the current installer ISO.
+
+## The kit, and why
+
+None of this is required. Any VLAN-capable router and any machine that runs Proxmox will do. Here is what I used and why it earned its place, in case you are buying.
+
+- **Host: a Dell 3050 Micro (used office PC), dedicated to the lab.** Silent, low power, runs all day without a fan screaming. A second-hand micro is a lot of Proxmox for very little money.
+- **RAM: upgraded from 16 GB to 32 GB.** The Kali box alone takes 8 GB. Add a target or two plus Proxmox's own overhead and 16 GB runs out fast. 32 GB lets the operator and a couple of victims run at once, and the upgrade is a cheap SODIMM.
+- **Router: a GL.iNet Flint 2.** I needed real VLAN segmentation and a box that can still route symmetric gigabit fibre while doing it. It runs OpenWrt underneath, so the firewall and VLAN control are proper, not a consumer toy.
 
 ## Set these first
 

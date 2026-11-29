@@ -25,7 +25,7 @@ jobs:
           node-version: "20"
 
       - name: Install md-to-pdf
-        run: npm install -g md-to-pdf
+        run: npm install -g md-to-pdf@5.2.5
 
       - name: Render each guide to PDF
         run: |
