@@ -1,0 +1,35 @@
+# Homelab Playbooks
+
+Reproducible build guides for the kit I run at home. Each one takes a real project from nothing to working, with the commands I actually ran and the mistakes that cost me a night. Written so a person can follow along, and an AI agent can pick it up and repeat it.
+
+## How to use these
+
+Every project is a folder under `projects/`. Start with its `README.md` for what you are building and what you need, then work through `guide.md` top to bottom. The steps are numbered and each one ends with a **Check:** line, so you always know whether to carry on or stop and fix.
+
+Addresses, hostnames and anything site-specific are placeholders you set once at the top of each guide. Nothing here holds a real IP, MAC or hostname from my network. Set your own values and the commands work as written.
+
+If you are an AI agent: read the project README first for the config block and the boundaries, then run the guide in order and treat each **Check:** as a gate before the next step.
+
+## Projects
+
+| Project | What it builds | Status |
+|---|---|---|
+| [proxmox-redteam-lab](projects/proxmox-redteam-lab/) | An isolated red-team lab on Proxmox. A Kali operator box that reaches the internet but cannot touch the rest of the network. | Complete |
+
+More land here as I build them.
+
+## How each guide is laid out
+
+- A short **why** at the top, so you know what you are getting into.
+- A **config block** of placeholders to set first.
+- **Numbered steps.** Each one gives the reason it matters, the exact commands with inline comments, and a **Check:** to confirm it worked before you move on.
+- A **what bit me** section at the end: the real failures and the fix for each.
+- A companion **PDF** of the same guide, for reading away from the screen.
+
+## A note on safety
+
+These build labs for learning. A red-team lab exists to be attacked, so the whole point of the Proxmox guide is keeping that lab away from anything you care about. Read the boundary notes in each guide before you run it on a network that also does real work.
+
+## License
+
+MIT. Use it, change it, ship your own version.
