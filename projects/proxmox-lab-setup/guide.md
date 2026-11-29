@@ -1,4 +1,4 @@
-# Proxmox red-team lab · build guide
+# Proxmox lab · initial setup guide
 
 This builds the lab one piece at a time, and every step ends with a check so you know whether to carry on or stop and fix. Work top to bottom.
 

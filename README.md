@@ -14,7 +14,7 @@ If you are an AI agent: read the project README first for the config block and t
 
 | Project | What it builds | Status |
 |---|---|---|
-| [proxmox-redteam-lab](projects/proxmox-redteam-lab/) | An isolated red-team lab on Proxmox. A Kali operator box that reaches the internet but cannot touch the rest of the network. | Complete |
+| [proxmox-lab-setup](projects/proxmox-lab-setup/) | The isolated lab setup on Proxmox. A Kali operator box that reaches the internet but cannot touch the rest of the network. The base for red-team practice. | Complete |
 
 More land here as I build them.
 
@@ -28,7 +28,7 @@ More land here as I build them.
 
 ## A note on safety
 
-These build labs for learning. A red-team lab exists to be attacked, so the whole point of the Proxmox guide is keeping that lab away from anything you care about. Read the boundary notes in each guide before you run it on a network that also does real work.
+These build labs for learning. A practice lab exists to be attacked, so the whole point of the Proxmox guide is keeping that lab away from anything you care about. Read the boundary notes in each guide before you run it on a network that also does real work.
 
 ## Credits
 

@@ -1,6 +1,6 @@
-# Proxmox red-team lab
+# Proxmox lab (initial setup)
 
-Build an isolated red-team lab on a Proxmox host. The result is a Kali box you can attack from and practise on, that reaches the internet for tool updates but cannot touch your hypervisor, your other machines, or anything else on your network. The isolation is built into the wiring, not bolted on with a rule you hope holds.
+Build the isolated base lab on a Proxmox host. The result is a Kali operator box that reaches the internet for tool updates but cannot touch your hypervisor, your other machines, or anything else on your network. The isolation is built into the wiring, not bolted on with a rule you hope holds. This is the groundwork the red-team practice runs on, not the practice itself.
 
 I built this to practise for an offensive-security exam. The host is dedicated to the lab, but it shares the home network, so the lab had to be useful and unable to reach anything else on it. That constraint shaped every decision below.
 
@@ -54,7 +54,7 @@ Seven steps, in order, in [guide.md](guide.md). Each ends with a check before th
 6. Get in without opening a door.
 7. Snapshot the clean baseline.
 
-A companion PDF of the full guide sits next to it: [proxmox-redteam-lab.pdf](proxmox-redteam-lab.pdf).
+A companion PDF of the full guide sits next to it: [proxmox-lab-setup.pdf](proxmox-lab-setup.pdf).
 
 ## Boundaries
 
