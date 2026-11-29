@@ -1,0 +1,52 @@
+name: Build PDFs
+
+# Renders each project's guide.md to a companion PDF and commits it beside the guide.
+# Runs on GitHub's runners, which have Chromium, so no local tooling is needed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "projects/**/guide.md"
+      - ".github/workflows/build-pdfs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pdf:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install md-to-pdf
+        run: npm install -g md-to-pdf
+
+      - name: Render each guide to PDF
+        run: |
+          set -euo pipefail
+          for guide in projects/*/guide.md; do
+            [ -e "$guide" ] || continue
+            dir=$(dirname "$guide")
+            name=$(basename "$dir")
+            echo "Rendering $guide -> $dir/$name.pdf"
+            md-to-pdf "$guide" --launch-options '{"args":["--no-sandbox"]}'
+            mv "$dir/guide.pdf" "$dir/$name.pdf"
+          done
+
+      - name: Commit PDFs if they changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add projects/*/*.pdf
+          if git diff --cached --quiet; then
+            echo "No PDF changes."
+          else
+            git commit -m "chore: rebuild project PDFs [skip ci]"
+            git push
+          fi
