@@ -15,6 +15,7 @@ If you are an AI agent: read the project README first for the config block and t
 | Project | What it builds | Status |
 |---|---|---|
 | [proxmox-lab-setup](projects/proxmox-lab-setup/) | The isolated lab setup on Proxmox. A Kali operator box that reaches the internet but cannot touch the rest of the network. The base for red-team practice. | Complete |
+| [proxmox-lab-images](projects/proxmox-lab-images/) | Keep a tooled master, freeze it into a reusable gold template, and rebuild the template cleanly when it changes. The step before cloning a fresh box per exercise. | Complete |
 
 More land here as I build them.
 
