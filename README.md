@@ -31,6 +31,24 @@ More land here as I build them.
 
 These build labs for learning. A practice lab exists to be attacked, so the whole point of the Proxmox guide is keeping that lab away from anything you care about. Read the boundary notes in each guide before you run it on a network that also does real work.
 
+## Further reading
+
+Resources I found useful building this lab and studying for OffSec's OSAI. Links only, no affiliation.
+
+- [OffSec AI-300 / OSAI course](https://www.offsec.com/courses/ai-300/) — the course this lab supports.
+- [OSAI exam guide](https://help.offsec.com/hc/en-us/articles/46593096734612-OSAI-Exam-Guide) — the authoritative exam rules.
+- [Miguel Llamazares — Passing OSAI](https://mll.sh/passing-osai/) — the write-up that started this project.
+- [SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red) — offensive-security "skills" for AI coding agents.
+- [ljagiello/ctf-skills](https://github.com/ljagiello/ctf-skills) — CTF-category agent skills.
+- [blacklanternsecurity/red-run](https://github.com/blacklanternsecurity/red-run) — offensive tooling and skills baseline.
+- [Lakera Agent Breaker](https://play.lakera.ai/agent-breaker) — free AI-agent attack practice.
+- [PortSwigger LLM attacks](https://portswigger.net/web-security/llm-attacks) — free LLM web-security labs.
+- [OWASP Top 10 for LLM / GenAI](https://genai.owasp.org/) — risk taxonomy for LLM applications.
+- [MITRE ATLAS](https://atlas.mitre.org/) — adversarial machine-learning threat matrix.
+- [Andy Gill — Bullying LLMs](https://blog.zsec.uk/bullyingllms/) — agent-driven vulnerability research at scale.
+- [DeepSeek + Claude Code](https://api-docs.deepseek.com/quick_start/agent_integrations/claude_code/) — running an alternative model behind Claude Code.
+- [HackTheBox COAE](https://academy.hackthebox.com/preview/certifications/htb-certified-offensive-ai-expert) — alternative offensive-AI certification.
+
 ## Credits
 
 This started with Miguel Llamazares. His write-up, [Passing the OSAI cert in just 1h 22min](https://mll.sh/passing-osai/), is what pushed me to stop thinking about OffSec's OSAI+ and actually study for it. If you are weighing up the cert, read that first. He is on [LinkedIn](https://www.linkedin.com/in/mllamazares/).
